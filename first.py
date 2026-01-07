@@ -1,0 +1,8 @@
+player_name
+favorite_food
+game_character
+player_score
+player_level
+negative_number
+is_game_over
+has_key
